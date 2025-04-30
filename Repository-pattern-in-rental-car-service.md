@@ -1,0 +1,1 @@
+The scope of this project is to demonstrate knowledge of the repository pattern by applying a structure based on SOLID principles.
